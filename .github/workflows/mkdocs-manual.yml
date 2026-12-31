@@ -1,10 +1,5 @@
 name: Manual documentation update to sync a deployed Version with Master branch
-on:
-  workflow_dispatch:
-    inputs:
-      version:
-        description: 'Version string to use (e.g."v0.0.1")'
-        required: true
+on: workflow_dispatch
 jobs:
   build:
     name: Manual documentation update to sync a deployed Version with Master branch
