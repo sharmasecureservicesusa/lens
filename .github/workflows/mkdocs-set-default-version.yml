@@ -1,10 +1,5 @@
 name: Update Default Documentation Version
-on:
-  workflow_dispatch:
-    inputs:
-      version:
-        description: 'Version string to be default (e.g."v0.0.1")'
-        required: true
+on: workflow_dispatch
 jobs:
   build:
     name: Update default docs Version
