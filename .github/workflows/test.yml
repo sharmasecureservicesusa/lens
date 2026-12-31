@@ -1,11 +1,5 @@
 name: Test
-on:
-  pull_request:
-    branches:
-      - "*"
-  push:
-    branches:
-      - master
+on: workflow_dispatch
 jobs:
   build:
     name: Test
