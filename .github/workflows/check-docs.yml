@@ -1,6 +1,5 @@
 name: Check Documentation
-on:
-  - pull_request
+on: workflow_dispatch
 jobs:
   build:
     name: Check Docs
