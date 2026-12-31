@@ -1,8 +1,5 @@
 name: Publish NPM Package Release
-on:
-  release:
-    types:
-      - published
+on: workflow_dispatch
 jobs:
   publish:
     name: Publish NPM Package Release
