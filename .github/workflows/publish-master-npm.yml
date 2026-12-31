@@ -1,8 +1,5 @@
 name: Publish NPM Package `master`
-on:
-  push:
-    branches:
-      - master
+on: workflow_dispatch
 jobs:
   publish:
     name: Publish NPM Package `master`
